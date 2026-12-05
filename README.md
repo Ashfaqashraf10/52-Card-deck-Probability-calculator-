@@ -1,5 +1,13 @@
 # # 🃏 52 Card Deck Probability Calculator
 
+## Reusable CardProb library
+
+The repository now includes a dependency-free exact probability API for Python 3.11+. See [library documentation](LIBRARY.md), [contribution guidelines](CONTRIBUTING.md), and [MIT license](LICENSE).
+
+Install from the cloned repository using `python -m pip install .`. Run tests with `python -m unittest -v test_cardprob`. PyPI publication is pending.
+
+
+
 ## 📌 Project Overview
 
 52 Card Deck Probability Calculator is a beginner-friendly Python project based on probability concepts and card mathematics. The project calculates the chances of drawing specific cards from a standard 52-card deck such as drawing an Ace, Heart, King, or other combinations.
